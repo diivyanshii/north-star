@@ -15,7 +15,7 @@ Conventional customer churn prediction pipelines maximize overall classification
 $$\mathbb{E}_{(x, y) \sim \mathcal{D}_{\text{test}}} [\mathbb{I}\{f^*(x) = 1 \mid y = 1\}] \gg \mathbb{E}_{(x, y) \sim \mathcal{D}_{\text{test}}} [\mathbb{I}\{f^{\text{base}}(x) = 1 \mid y = 1\}]$$
 
 ### Key Empirical Findings:
-1. **Generalization Gap ($\Delta_{\text{gen}}$):** **`+0.1241`**
+1. **Generalization Gap ($\Delta_{\text{gen}}$):** **`+0.1635`**
    - Out-of-distribution (OOD) testing on customers with held-out tenure ranges ($\ge 60$ months vs training on $\le 48$ months) demonstrates that XGBoost degrades far less than Logistic Regression ($0.5727$ vs $0.6968$).
 2. **Recall Frontier under SMOTE:**
    - Logistic Regression: **74.33%** (ROC-AUC: 0.8354)
