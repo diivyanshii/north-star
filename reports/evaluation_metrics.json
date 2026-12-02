@@ -1,0 +1,321 @@
+{
+  "smote_results": {
+    "Logistic Regression": {
+      "recall": 0.7433155080213903,
+      "roc_auc": 0.835425869952724,
+      "precision": 0.5366795366795367,
+      "f1": 0.6233183856502242,
+      "accuracy": 0.7615330021291696,
+      "confusion_matrix": {
+        "TN": 795,
+        "FP": 240,
+        "FN": 96,
+        "TP": 278,
+        "matrix": [
+          [
+            795,
+            240
+          ],
+          [
+            96,
+            278
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "recall": 0.7433155080213903,
+      "roc_auc": 0.84081350590302,
+      "precision": 0.5366795366795367,
+      "f1": 0.6233183856502242,
+      "accuracy": 0.7615330021291696,
+      "confusion_matrix": {
+        "TN": 795,
+        "FP": 240,
+        "FN": 96,
+        "TP": 278,
+        "matrix": [
+          [
+            795,
+            240
+          ],
+          [
+            96,
+            278
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "recall": 0.7352941176470589,
+      "roc_auc": 0.8348123175488905,
+      "precision": 0.5319148936170213,
+      "f1": 0.6172839506172839,
+      "accuracy": 0.7579843860894251,
+      "confusion_matrix": {
+        "TN": 793,
+        "FP": 242,
+        "FN": 99,
+        "TP": 275,
+        "matrix": [
+          [
+            793,
+            242
+          ],
+          [
+            99,
+            275
+          ]
+        ]
+      }
+    }
+  },
+  "imbalanced_results": {
+    "Logistic Regression": {
+      "recall": 0.5588235294117647,
+      "roc_auc": 0.8420677361853834,
+      "precision": 0.6572327044025157,
+      "f1": 0.6040462427745664,
+      "accuracy": 0.8055358410220014,
+      "confusion_matrix": {
+        "TN": 926,
+        "FP": 109,
+        "FN": 165,
+        "TP": 209,
+        "matrix": [
+          [
+            926,
+            109
+          ],
+          [
+            165,
+            209
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "recall": 0.5187165775401069,
+      "roc_auc": 0.8419450257046166,
+      "precision": 0.6643835616438356,
+      "f1": 0.5825825825825826,
+      "accuracy": 0.8026969481902059,
+      "confusion_matrix": {
+        "TN": 937,
+        "FP": 98,
+        "FN": 180,
+        "TP": 194,
+        "matrix": [
+          [
+            937,
+            98
+          ],
+          [
+            180,
+            194
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "recall": 0.5481283422459893,
+      "roc_auc": 0.843274173964711,
+      "precision": 0.6655844155844156,
+      "f1": 0.6011730205278593,
+      "accuracy": 0.8069552874378992,
+      "confusion_matrix": {
+        "TN": 932,
+        "FP": 103,
+        "FN": 169,
+        "TP": 205,
+        "matrix": [
+          [
+            932,
+            103
+          ],
+          [
+            169,
+            205
+          ]
+        ]
+      }
+    }
+  },
+  "ros_results": {
+    "Logistic Regression": {
+      "recall": 0.786096256684492,
+      "roc_auc": 0.8421064868635202,
+      "precision": 0.499151103565365,
+      "f1": 0.6105919003115264,
+      "accuracy": 0.7338537970191625,
+      "confusion_matrix": {
+        "TN": 740,
+        "FP": 295,
+        "FN": 80,
+        "TP": 294,
+        "matrix": [
+          [
+            740,
+            295
+          ],
+          [
+            80,
+            294
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "recall": 0.7727272727272727,
+      "roc_auc": 0.8412978893797308,
+      "precision": 0.5371747211895911,
+      "f1": 0.6337719298245614,
+      "accuracy": 0.7629524485450674,
+      "confusion_matrix": {
+        "TN": 786,
+        "FP": 249,
+        "FN": 85,
+        "TP": 289,
+        "matrix": [
+          [
+            786,
+            249
+          ],
+          [
+            85,
+            289
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "recall": 0.786096256684492,
+      "roc_auc": 0.8428711669120876,
+      "precision": 0.5212765957446809,
+      "f1": 0.6268656716417911,
+      "accuracy": 0.751596877217885,
+      "confusion_matrix": {
+        "TN": 765,
+        "FP": 270,
+        "FN": 80,
+        "TP": 294,
+        "matrix": [
+          [
+            765,
+            270
+          ],
+          [
+            80,
+            294
+          ]
+        ]
+      }
+    }
+  },
+  "generalization_gap": {
+    "baseline_recall_id": 0.7069486404833837,
+    "baseline_recall_ood": 0.010101010101010102,
+    "baseline_gap": 0.6968476303823736,
+    "xgboost_recall_id": 0.6646525679758308,
+    "xgboost_recall_ood": 0.13131313131313133,
+    "xgboost_gap": 0.5333394366626996,
+    "delta_gen": 0.16350819371967407,
+    "hypothesis_supported_by_gap": true
+  },
+  "falsification_analysis": {
+    "criterion_1": {
+      "name": "Generalization Gap (Delta_gen > 0)",
+      "delta_gen": 0.16350819371967407,
+      "violated": false,
+      "status": "SUPPORTED (Delta_gen > 0)",
+      "detail": "Delta_gen = 0.1635 (Baseline gap: 0.6968, XGBoost gap: 0.5333)"
+    },
+    "criterion_2": {
+      "name": "SMOTE vs Random Oversampling",
+      "smote_recall": 0.7352941176470589,
+      "ros_recall": 0.786096256684492,
+      "violated": true,
+      "status": "VIOLATED (Gain vanishes with ROS)",
+      "detail": "SMOTE Recall = 73.53%, ROS Recall = 78.61%"
+    },
+    "criterion_3": {
+      "name": "Metric Consistency (ROC-AUC vs Recall)",
+      "xgb_auc": 0.8348123175488905,
+      "lr_auc": 0.835425869952724,
+      "violated": false,
+      "status": "SUPPORTED (ROC-AUC remains robust and consistent)",
+      "detail": "XGBoost AUC: 0.8348 vs Baseline LR AUC: 0.8354"
+    },
+    "criterion_4": {
+      "name": "Multi-factor Decision Boundary",
+      "top_feature": "Contract_Two year",
+      "top_feature_share": 0.29228848926676504,
+      "violated": false,
+      "status": "SUPPORTED (Balanced multi-factor boundary, top feature is Contract_Two year at 29.2%)",
+      "detail": "Top feature 'Contract_Two year' accounts for 29.2% of total importance (< 60% threshold)."
+    },
+    "central_hypothesis_supported": false
+  },
+  "top_features": [
+    {
+      "feature": "Contract_Two year",
+      "xgboost_importance": 0.29228848218917847,
+      "rf_importance": 0.09746099080401195,
+      "lr_abs_coeff_norm": 0.03980898464560062
+    },
+    {
+      "feature": "Contract_One year",
+      "xgboost_importance": 0.17916645109653473,
+      "rf_importance": 0.057607100195797324,
+      "lr_abs_coeff_norm": 0.023698838565205035
+    },
+    {
+      "feature": "OnlineSecurity_No internet service",
+      "xgboost_importance": 0.15548352897167206,
+      "rf_importance": 0.01846912332303949,
+      "lr_abs_coeff_norm": 0.017737590411289472
+    },
+    {
+      "feature": "InternetService_No",
+      "xgboost_importance": 0.056915491819381714,
+      "rf_importance": 0.012339740645839706,
+      "lr_abs_coeff_norm": 0.017737590411289472
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "xgboost_importance": 0.05232275277376175,
+      "rf_importance": 0.06229081051299094,
+      "lr_abs_coeff_norm": 0.1231337740476725
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "xgboost_importance": 0.03507222607731819,
+      "rf_importance": 0.00928217352089888,
+      "lr_abs_coeff_norm": 0.05080338838817058
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "xgboost_importance": 0.02799084037542343,
+      "rf_importance": 0.07321223585481844,
+      "lr_abs_coeff_norm": 0.04566554204171735
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "xgboost_importance": 0.021047651767730713,
+      "rf_importance": 0.0454140297490632,
+      "lr_abs_coeff_norm": 0.04286804283661457
+    },
+    {
+      "feature": "tenure",
+      "xgboost_importance": 0.01912604831159115,
+      "rf_importance": 0.15961409528509238,
+      "lr_abs_coeff_norm": 0.02928669982461657
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "xgboost_importance": 0.015740497037768364,
+      "rf_importance": 0.04574586220684375,
+      "lr_abs_coeff_norm": 0.0009265319250531047
+    }
+  ]
+}

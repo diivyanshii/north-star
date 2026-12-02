@@ -1,0 +1,55 @@
+{
+  "dataset_shape": [
+    7043,
+    20
+  ],
+  "overall_churn_rate": 0.2653698707936959,
+  "contract_churn_rates": {
+    "Month-to-month": 0.4270967741935484,
+    "One year": 0.11269517990495587,
+    "Two year": 0.02831858407079646
+  },
+  "internet_churn_rates": {
+    "DSL": 0.1895910780669145,
+    "Fiber optic": 0.4189276485788114,
+    "No": 0.07404980340760157
+  },
+  "tech_support_churn_rates": {
+    "No": 0.4163547365390153,
+    "No internet service": 0.07404980340760157,
+    "Yes": 0.15166340508806261
+  },
+  "tenure_group_churn_rates": {
+    "<6 months": 0.5293720459149224,
+    "6-12 months": 0.3588652482269504,
+    "12-24 months": 0.287109375,
+    "24-48 months": 0.2038895859473024,
+    ">48 months": 0.09513175524787852
+  },
+  "correlations": {
+    "tenure": {
+      "tenure": 1.0,
+      "MonthlyCharges": 0.24789985628615094,
+      "TotalCharges": 0.8254640864073051,
+      "Churn_Binary": -0.35222867011307885
+    },
+    "MonthlyCharges": {
+      "tenure": 0.24789985628615094,
+      "MonthlyCharges": 1.0,
+      "TotalCharges": 0.6508643497230377,
+      "Churn_Binary": 0.19335642223784716
+    },
+    "TotalCharges": {
+      "tenure": 0.8254640864073051,
+      "MonthlyCharges": 0.6508643497230377,
+      "TotalCharges": 1.0,
+      "Churn_Binary": -0.19903683186929222
+    },
+    "Churn_Binary": {
+      "tenure": -0.35222867011307885,
+      "MonthlyCharges": 0.19335642223784716,
+      "TotalCharges": -0.19903683186929222,
+      "Churn_Binary": 1.0
+    }
+  }
+}
