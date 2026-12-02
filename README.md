@@ -1,5 +1,5 @@
 # Customer Churn Prediction Pipeline
-### Statistical Machine Learning Lab — Project Milestone 2
+### Statistical Machine Learning Lab — Project Milestone 3
 
 **Author:** Divyanshi Singh  
 **Enrollment Number:** S25CSEU0530  
