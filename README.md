@@ -1,5 +1,5 @@
 # Customer Churn Prediction Pipeline
-### Statistical Machine Learning Lab — Project Milestone 3
+### Statistical Machine Learning Lab - Project Milestone 3
 
 **Author:** Divyanshi Singh  
 **Enrollment Number:** S25CSEU0530  
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Project Overview & Central Hypothesis
+# Project Overview & Central Hypothesis
 
 Conventional customer churn prediction pipelines maximize overall classification accuracy on historical records, frequently masking severe class imbalance (~73.5% retained vs ~26.5% churned). This project empirically investigates whether a gradient-boosted ensemble trained on **SMOTE-balanced** customer data attains superior minority-class **Recall** and **out-of-distribution stability** compared to a conventional linear baseline of matched compute budget, without compromising ROC-AUC:
 
@@ -26,7 +26,7 @@ $$\mathbb{E}_{(x, y) \sim \mathcal{D}_{\text{test}}} [\mathbb{I}\{f^*(x) = 1 \mi
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```
 div/
@@ -56,7 +56,7 @@ div/
 
 ---
 
-## ⚡ Lightweight & RAM-Optimized Design
+## Lightweight & RAM-Optimized Design
 
 To prevent system memory saturation on standard hardware:
 - All estimators are configured with single-core workers (`n_jobs=1`), eliminating multithreading forks.
@@ -65,7 +65,7 @@ To prevent system memory saturation on standard hardware:
 
 ---
 
-## 🚀 Quickstart Guide
+## Quickstart Guide
 
 The Vite/React frontend calls `api.py`, which loads the included model artifacts. See [`VITE_SETUP.md`](VITE_SETUP.md) for the complete setup.
 
@@ -95,7 +95,7 @@ To regenerate model artifacts and reports, run `python main.py`. The legacy Stre
 
 ---
 
-## 🎯 UN Sustainable Development Goal (SDG) Alignment
+## UN Sustainable Development Goal (SDG) Alignment
 **SDG 8: Decent Work and Economic Growth (Target 8.2)**
 - Proactively identifies customer dissatisfaction to maintain business revenue stability.
 - Safeguards enterprise viability and employment by mitigating costly involuntary churn.
